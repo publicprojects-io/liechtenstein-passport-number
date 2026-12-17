@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "liechtenstein-passport-number"
+crate = "liechtenstein-passport-number"
+owner_team = "publicprojects-io/liechtenstein-passport-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Liechtenstein"
+name_en = "Liechtenstein"
+iso = "LI"
+
+[identifier]
+name = "Reisepass-Nummer"
+name_en = "National Passport Number"
+reference_title = "Liechtenstein passport"
+reference_url = "https://en.wikipedia.org/wiki/Liechtenstein_passport"
+description = "Combination of 1 letter and 5 numbers, for example R00536."
+where_found = "Liechtenstein passport (Reisepass) issued by the Office of Civil Affairs."
+format = "1 letter followed by 5 digits (e.g. R00536)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"

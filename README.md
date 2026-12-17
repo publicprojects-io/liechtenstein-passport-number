@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/liechtenstein-passport-number-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/liechtenstein-passport-number-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/liechtenstein-passport-number-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Liechtenstein passport](https://en.wikipedia.org/wiki/Liechtenstein_passport)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`liechtenstein-passport-number-c`](liechtenstein-passport-number-c/) | [README](liechtenstein-passport-number-c/README.md) | [spec](liechtenstein-passport-number-c/spec/index.md) |
-| C++ | [`liechtenstein-passport-number-cpp`](liechtenstein-passport-number-cpp/) | [README](liechtenstein-passport-number-cpp/README.md) | [spec](liechtenstein-passport-number-cpp/spec/index.md) |
-| C# | [`liechtenstein-passport-number-csharp`](liechtenstein-passport-number-csharp/) | [README](liechtenstein-passport-number-csharp/README.md) | [spec](liechtenstein-passport-number-csharp/spec/index.md) |
-| Elixir | [`liechtenstein-passport-number-elixir`](liechtenstein-passport-number-elixir/) | [README](liechtenstein-passport-number-elixir/README.md) | [spec](liechtenstein-passport-number-elixir/spec/index.md) |
-| Go | [`liechtenstein-passport-number-go`](liechtenstein-passport-number-go/) | [README](liechtenstein-passport-number-go/README.md) | [spec](liechtenstein-passport-number-go/spec/index.md) |
-| Java | [`liechtenstein-passport-number-java`](liechtenstein-passport-number-java/) | [README](liechtenstein-passport-number-java/README.md) | [spec](liechtenstein-passport-number-java/spec/index.md) |
-| JavaScript | [`liechtenstein-passport-number-javascript`](liechtenstein-passport-number-javascript/) | [README](liechtenstein-passport-number-javascript/README.md) | [spec](liechtenstein-passport-number-javascript/spec/index.md) |
-| Kotlin | [`liechtenstein-passport-number-kotlin`](liechtenstein-passport-number-kotlin/) | [README](liechtenstein-passport-number-kotlin/README.md) | [spec](liechtenstein-passport-number-kotlin/spec/index.md) |
-| PHP | [`liechtenstein-passport-number-php`](liechtenstein-passport-number-php/) | [README](liechtenstein-passport-number-php/README.md) | [spec](liechtenstein-passport-number-php/spec/index.md) |
-| Python | [`liechtenstein-passport-number-python`](liechtenstein-passport-number-python/) | [README](liechtenstein-passport-number-python/README.md) | [spec](liechtenstein-passport-number-python/spec/index.md) |
-| Ruby | [`liechtenstein-passport-number-ruby`](liechtenstein-passport-number-ruby/) | [README](liechtenstein-passport-number-ruby/README.md) | [spec](liechtenstein-passport-number-ruby/spec/index.md) |
-| Rust | [`liechtenstein-passport-number-rust`](liechtenstein-passport-number-rust/) | [README](liechtenstein-passport-number-rust/README.md) | [spec](liechtenstein-passport-number-rust/spec/index.md) |
-| Swift | [`liechtenstein-passport-number-swift`](liechtenstein-passport-number-swift/) | [README](liechtenstein-passport-number-swift/README.md) | [spec](liechtenstein-passport-number-swift/spec/index.md) |
-| TypeScript | [`liechtenstein-passport-number-typescript`](liechtenstein-passport-number-typescript/) | [README](liechtenstein-passport-number-typescript/README.md) | [spec](liechtenstein-passport-number-typescript/spec/index.md) |
-| Zig | [`liechtenstein-passport-number-zig`](liechtenstein-passport-number-zig/) | [README](liechtenstein-passport-number-zig/README.md) | [spec](liechtenstein-passport-number-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/liechtenstein-passport-number`](https://github.com/publicprojects-io/liechtenstein-passport-number),
+administered by the `publicprojects-io/liechtenstein-passport-number-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).
