@@ -1,7 +1,7 @@
 ---
 title: "Specification: National Passport Number (Liechtenstein)"
 identifier: liechtenstein-passport-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | National Passport Number — Reisepass-Nummer |
 | Country | Liechtenstein, ISO 3166 code `LI` |
 | Slug | `liechtenstein-passport-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`liechtenstein-passport-number`](https://github.com/publicprojects-io/liechtenstein-passport-number/tree/main/implementations/rust) (Rust) |
 

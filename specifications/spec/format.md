@@ -1,7 +1,7 @@
 ---
 title: "Format: National Passport Number (Liechtenstein)"
 identifier: liechtenstein-passport-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
